@@ -1,27 +1,37 @@
-# 🌐 MyWebsite
+# Hani Esreb — Personal portfolio
 
-A modern, responsive personal website showcasing my profile, skills, and projects.  
-Built with a clean UI, smooth interactions, and a focus on performance and simplicity.
+A responsive project portfolio built with React, TypeScript, Vite and CSS. It presents my work in data engineering, software development and applied AI.
 
-## 🚀 Live Preview
-www.haniesreb.com
+**[Visit the portfolio](https://www.haniesreb.com/)**
 
----
+## Highlights
 
-## 🛠️ Tech Stack
-- **Frontend:** React (Vite)
-- **Styling:** CSS / Tailwind CSS
-- **Language:** JavaScript
-- **Build Tool:** Vite
-- **Version Control:** Git & GitHub
+- Filterable project gallery with keyboard-accessible case study dialogs.
+- Real QuantScope dashboard screenshot and explicit architecture summaries for other projects.
+- Persistent light/dark theme, responsive navigation and reduced-motion support.
+- Project source and demo links, education, technical toolkit and contact information.
+- No client-side API keys, backend or tracking required.
 
----
+## Local development
 
-## ✨ Features
-- Responsive design (mobile, tablet, desktop)
-- Modern UI/UX
-- Fast loading and optimized assets
-- Clean and scalable project structure
-- Easy to customize
+Use Node.js 22+ and npm.
 
----
+```sh
+npm ci
+npm run dev
+npm run lint
+npm run build
+npm run preview
+```
+
+Project information is in `src/projects.ts`; the main layout and contact links are in `src/App.tsx`. Design tokens and responsive styles live in `src/style.css`.
+
+## Deployment
+
+Deploy the generated `dist/` directory on a static host. Netlify configuration is included. The custom domain and production deployment must be managed through the existing hosting provider. Dependencies and generated builds are ignored by Git.
+
+## Attribution and notes
+
+The original portrait is reused from this repository. QuantScope's screenshot comes from the v0.1.0 release and depicts synthetic demonstration data. Architecture illustrations describe project data flow; they are not screenshots. The contact links open the visitor's email client or external profile.
+
+The previous public resume is retained for compatibility; it is not promoted in the redesigned UI because its currency has not been confirmed.
